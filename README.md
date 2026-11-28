@@ -1,29 +1,29 @@
 # Alfred
 
-Un equipo de asistentes que atiende tus canales, ordena tus pendientes y te devuelve
-solo lo que necesita tu decision.
+A team of assistants that handles your channels, organizes your to-dos, and hands back
+only what needs your decision.
 
-## Que hace
+## What it does
 
-- Atiende y clasifica lo que llega por **Telegram, WhatsApp y Slack**.
-- Arma la lista de pendientes del dia y la cierra solo con evidencia de que se hizo.
-- Lee documentos, contratos y planillas, y responde citando la parte exacta.
-- Busca trabajo por vos: ofertas, CV adaptado y postulaciones registradas.
-- Te avisa cuando algo se traba, en vez de esperar a que lo preguntes.
+- Receives and sorts what arrives through **Telegram, WhatsApp and Slack**.
+- Builds the day's to-do list and closes items only with evidence that the work was done.
+- Reads documents, contracts and spreadsheets, and answers by citing the exact passage.
+- Looks for work on your behalf: job listings, tailored CVs and logged applications.
+- Warns you when something is stuck instead of waiting for you to ask.
 
-## Como se usa
+## How it is used
 
-1. Conectas tus canales y tu correo.
-2. Le decis en que tiene que trabajar esta semana.
-3. Alfred reparte el trabajo entre sus especialistas y te reporta.
+1. You connect your channels and your email.
+2. You tell it what to work on this week.
+3. Alfred splits the work among its specialists and reports back.
 
-## Lo que tenes que saber
+## What you should know
 
-- Corre en un equipo tuyo, con tus datos. No hay una nube de Alfred.
-- El unico costo fijo es una suscripcion de Claude de 20 USD por mes.
-- Este repositorio es informativo: describe el producto con capturas. No incluye
-  el codigo de la aplicacion.
+- It runs on a machine you own, with your data. There is no Alfred cloud.
+- The only fixed cost is a Claude subscription of 20 USD per month.
+- This repository is informational: it describes the product with screenshots. It does
+  not include the application code.
 
-## Contacto
+## Contact
 
-Para una demo, escribime.
+For a demo, get in touch.
